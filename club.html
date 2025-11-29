@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.7.3/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.7.3/core.js"></script>
+    <title>Club Information</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <h1 class="logo">Comba Casa University</h1>
+        <nav class="nav-links">
+            <a href="page.html">Home</a>
+            <a href="grade.html">Grade Calculator</a>
+            <a href="club.html">Clubs</a>
+        </nav>
+    </header>
+    
+    <h1>Club Information</h1>
+
+    <div class="container">
+        <label>Select a Club:</label>
+        <select id="clubchoices">
+            <option value="Fencing">Fencing Club</option>
+            <option value="TKD">TKD Club</option>
+            <option value="Wrestling">Wrestling Club</option>
+        </select>
+        <button py-click="show_info">Club Information</button>
+    </div>
+
+    <div id="output"></div>
+    <py-script src="club.py"></py-script>
+</body>
+</html>
